@@ -1,0 +1,3 @@
+class Penulis{
+    String namaPenulis;
+}

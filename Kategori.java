@@ -1,0 +1,4 @@
+class Kategori {
+    String namaKategori;
+}
+    
