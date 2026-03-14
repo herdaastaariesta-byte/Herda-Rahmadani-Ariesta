@@ -1,1 +1,0 @@
-# Herda-Rahmadani-Ariesta
